@@ -1,0 +1,14 @@
+venv/
+.browser_profile/
+__pycache__/
+*.pyc
+
+# 本地隐私：账号、凭证、运行日志、周报正文
+users.json
+credentials/
+weekly/
+weekly_archive/
+clockin.log
+
+# APK 解包分析产物（360MB，且超过 GitHub 单文件 100MB 限制）
+apk_analysis/

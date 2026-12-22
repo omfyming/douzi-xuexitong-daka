@@ -1,0 +1,1 @@
+requests>=2.31.0filetype>=1.2.0schedule>=1.2.0websocket-client>=1.6.0
